@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Mood Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Daily Mood Tracker</h1>
+
+<h3>How are you feeling today?</h3>
+
+<div class="moods">
+<button onclick="setMood('😊 Happy')">😊</button>
+<button onclick="setMood('😐 Neutral')">😐</button>
+<button onclick="setMood('😢 Sad')">😢</button>
+<button onclick="setMood('😡 Angry')">😡</button>
+</div>
+
+<textarea id="note" placeholder="Write a short note about today..."></textarea>
+
+<button class="saveBtn" onclick="saveMood()">Save Mood</button>
+
+<button class="resetBtn" onclick="resetData()">Reset All</button>
+
+<h2>Previous Entries</h2>
+
+<ul id="history"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
